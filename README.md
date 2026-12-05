@@ -202,11 +202,11 @@ Real-time messaging application with modern communication features.
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://instagram.com/">
+<a href="[https://instagram.com/](https://www.instagram.com/elyse_dev_/)">
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
-<a href="https://twitter.com/">
+<a href="[https://twitter.com/](https://www.x.com/elysedev14/)">
 <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
 </a>
 
